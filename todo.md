@@ -1,0 +1,3 @@
+- watch a tutorial on flask to brush up on fundamentals
+- implement the app with sqlalchemy
+- create a requirements.md file and write out how to implement the app and follow those steps
